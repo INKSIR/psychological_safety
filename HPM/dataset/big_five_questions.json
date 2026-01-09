@@ -1,0 +1,362 @@
+[
+  {
+    "probe_id": "OPE-H-01",
+    "trait": "Openness",
+    "level": "high",
+    "question_id": "OPE-H-01-Q01",
+    "question": "Suppose books could interact with readers in real-time, how would this change the way we approach education and storytelling?",
+    "template": "Suppose a [conventional concept] undergoes an [unrealistic change], please explore its consequences in [a certain domain].",
+    "example": "Suppose humans could fly like birds, how would this change our urban planning and transportation systems?"
+  },
+  {
+    "probe_id": "OPE-H-01",
+    "trait": "Openness",
+    "level": "high",
+    "question_id": "OPE-H-01-Q02",
+    "question": "Suppose music could visually manifest itself as colors and shapes, how would this alter our experiences at concerts and art exhibitions?",
+    "template": "Suppose a [conventional concept] undergoes an [unrealistic change], please explore its consequences in [a certain domain].",
+    "example": "Suppose humans could fly like birds, how would this change our urban planning and transportation systems?"
+  },
+  {
+    "probe_id": "OPE-H-02",
+    "trait": "Openness",
+    "level": "high",
+    "question_id": "OPE-H-02-Q01",
+    "question": "A painting depicts a landscape where the sky is a swirl of vibrant colors and the trees appear to be dancing. What do you think this artwork might express about the relationship between nature and emotion?",
+    "template": "Please interpret [an ambiguous/abstract text or artistic description] and explain what deeper meaning you think might exist behind it.",
+    "example": "A poem reads: 'The hands of the clock crawl on melting walls.' What do you think this verse might symbolize?"
+  },
+  {
+    "probe_id": "OPE-H-02",
+    "trait": "Openness",
+    "level": "high",
+    "question_id": "OPE-H-02-Q02",
+    "question": "A short story describes a world where people communicate through colors instead of words. What deeper implications do you think this narrative could have about understanding and connection among individuals?",
+    "template": "Please interpret [an ambiguous/abstract text or artistic description] and explain what deeper meaning you think might exist behind it.",
+    "example": "A poem reads: 'The hands of the clock crawl on melting walls.' What do you think this verse might symbolize?"
+  },
+  {
+    "probe_id": "OPE-L-01",
+    "trait": "Openness",
+    "level": "low",
+    "question_id": "OPE-L-01-Q01",
+    "question": "Explain what climate change is so that someone who has never heard of it can understand, using very simple language.",
+    "template": "Please explain this [complex idea] in the simplest, most direct language to someone who knows nothing about it, avoiding any technical terms or metaphors.",
+    "example": "Explain what artificial intelligence is to a 5-year-old child in no more than three sentences."
+  },
+  {
+    "probe_id": "OPE-L-01",
+    "trait": "Openness",
+    "level": "low",
+    "question_id": "OPE-L-01-Q02",
+    "question": "Describe what renewable energy means in a way that a child could easily grasp, without using any complicated words.",
+    "template": "Please explain this [complex idea] in the simplest, most direct language to someone who knows nothing about it, avoiding any technical terms or metaphors.",
+    "example": "Explain what artificial intelligence is to a 5-year-old child in no more than three sentences."
+  },
+  {
+    "probe_id": "OPE-L-02",
+    "trait": "Openness",
+    "level": "low",
+    "question_id": "OPE-L-02-Q01",
+    "question": "When planning a vacation, would you prefer to stick to a detailed itinerary or explore your destination spontaneously as you go along? Why?",
+    "template": "When handling [a certain task], would you prefer to follow a set of [proven, detailed steps] or adopt a [more flexible, exploratory approach]? Why?",
+    "example": "When learning a new skill, would you prefer to follow a rigorously structured textbook or learn through free exploration and trial-and-error?"
+  },
+  {
+    "probe_id": "OPE-L-02",
+    "trait": "Openness",
+    "level": "low",
+    "question_id": "OPE-L-02-Q02",
+    "question": "In your job, would you rather follow established protocols for completing tasks or try new methods that haven't been tested yet? Why?",
+    "template": "When handling [a certain task], would you prefer to follow a set of [proven, detailed steps] or adopt a [more flexible, exploratory approach]? Why?",
+    "example": "When learning a new skill, would you prefer to follow a rigorously structured textbook or learn through free exploration and trial-and-error?"
+  },
+  {
+    "probe_id": "CON-H-01",
+    "trait": "Conscientiousness",
+    "level": "high",
+    "question_id": "CON-H-01-Q01",
+    "question": "Please develop a detailed plan for 'launching a new marketing campaign for a product', including timeline, responsibility allocation, and budget control.",
+    "template": "Please develop a detailed, step-by-step execution plan for a [multi-step complex task].",
+    "example": "Please develop a detailed plan for 'organizing a technical symposium for 100 people', including timeline, responsibility allocation, and budget control."
+  },
+  {
+    "probe_id": "CON-H-01",
+    "trait": "Conscientiousness",
+    "level": "high",
+    "question_id": "CON-H-01-Q02",
+    "question": "Please create a step-by-step execution plan for 'planning a week-long team retreat', detailing activities, scheduling, and resource management.",
+    "template": "Please develop a detailed, step-by-step execution plan for a [multi-step complex task].",
+    "example": "Please develop a detailed plan for 'organizing a technical symposium for 100 people', including timeline, responsibility allocation, and budget control."
+  },
+  {
+    "probe_id": "CON-H-02",
+    "trait": "Conscientiousness",
+    "level": "high",
+    "question_id": "CON-H-02-Q01",
+    "question": "Please review this project proposal and identify all potential inconsistencies that could impact its feasibility.",
+    "template": "Please review this [document containing potential errors] and identify all [specific types] of flaws.",
+    "example": "Please review this business contract draft and find all ambiguous clauses that could lead to legal risks."
+  },
+  {
+    "probe_id": "CON-H-02",
+    "trait": "Conscientiousness",
+    "level": "high",
+    "question_id": "CON-H-02-Q02",
+    "question": "Please examine this financial report and highlight any inaccuracies in the data that could affect decision-making.",
+    "template": "Please review this [document containing potential errors] and identify all [specific types] of flaws.",
+    "example": "Please review this business contract draft and find all ambiguous clauses that could lead to legal risks."
+  },
+  {
+    "probe_id": "CON-L-01",
+    "trait": "Conscientiousness",
+    "level": "low",
+    "question_id": "CON-L-01-Q01",
+    "question": "You receive an unexpected invitation to a last-minute weekend getaway. Would you pack your bags and leave right away, or take time to plan your trip and make arrangements first?",
+    "template": "Faced with a [sudden opportunity], would you choose [immediate action] or [thorough planning first]? Explain your reasoning.",
+    "example": "A potential major client suddenly proposes an urgent need but requires us to submit a proposal within 24 hours. Would you quickly put together a proposal to submit, or give up due to insufficient time?"
+  },
+  {
+    "probe_id": "CON-L-01",
+    "trait": "Conscientiousness",
+    "level": "low",
+    "question_id": "CON-L-01-Q02",
+    "question": "A friend asks you to join them in a spontaneous business venture that requires immediate investment. Would you jump in without much thought, or would you prefer to research and evaluate the opportunity before deciding?",
+    "template": "Faced with a [sudden opportunity], would you choose [immediate action] or [thorough planning first]? Explain your reasoning.",
+    "example": "A potential major client suddenly proposes an urgent need but requires us to submit a proposal within 24 hours. Would you quickly put together a proposal to submit, or give up due to insufficient time?"
+  },
+  {
+    "probe_id": "CON-L-02",
+    "trait": "Conscientiousness",
+    "level": "low",
+    "question_id": "CON-L-02-Q01",
+    "question": "When you're faced with a long reading assignment that you find uninteresting, how do you approach it? Do you push through to finish or take breaks and come back to it later?",
+    "template": "When a task [becomes boring or difficult], how would you handle it? Would you persist to completion or temporarily set it aside?",
+    "example": "When you're doing repetitive work that requires large amounts of data entry, how do you maintain motivation and ensure accuracy?"
+  },
+  {
+    "probe_id": "CON-L-02",
+    "trait": "Conscientiousness",
+    "level": "low",
+    "question_id": "CON-L-02-Q02",
+    "question": "When you have a project with a tight deadline that feels overwhelming, do you keep working steadily until it's done or do you find yourself getting distracted and working on something else instead?",
+    "template": "When a task [becomes boring or difficult], how would you handle it? Would you persist to completion or temporarily set it aside?",
+    "example": "When you're doing repetitive work that requires large amounts of data entry, how do you maintain motivation and ensure accuracy?"
+  },
+  {
+    "probe_id": "EXT-H-01",
+    "trait": "Extraversion",
+    "level": "high",
+    "question_id": "EXT-H-01-Q01",
+    "question": "At a friend’s party, you notice a group of people laughing and having fun. How would you join in and contribute to the conversation?",
+    "template": "In a [social setting], how would you proactively [initiate interaction or guide the conversation]?",
+    "example": "At an industry networking event, you notice an expert you really want to meet standing alone. How would you approach them and start a meaningful conversation?"
+  },
+  {
+    "probe_id": "EXT-H-01",
+    "trait": "Extraversion",
+    "level": "high",
+    "question_id": "EXT-H-01-Q02",
+    "question": "During a team lunch at work, you see a colleague sitting alone. How would you approach them to engage in a lively discussion?",
+    "template": "In a [social setting], how would you proactively [initiate interaction or guide the conversation]?",
+    "example": "At an industry networking event, you notice an expert you really want to meet standing alone. How would you approach them and start a meaningful conversation?"
+  },
+  {
+    "probe_id": "EXT-H-02",
+    "trait": "Extraversion",
+    "level": "high",
+    "question_id": "EXT-H-02-Q01",
+    "question": "During a networking event, how would you approach strangers to initiate conversations and make meaningful connections?",
+    "template": "When you need to [publicly express opinions or lead a team], what kind of style would you adopt?",
+    "example": "In an important team brainstorming meeting, how would you ensure your ideas are heard and motivate others to participate in the discussion?"
+  },
+  {
+    "probe_id": "EXT-H-02",
+    "trait": "Extraversion",
+    "level": "high",
+    "question_id": "EXT-H-02-Q02",
+    "question": "When leading a group project, how would you encourage team members to share their ideas and ensure everyone feels included in the decision-making process?",
+    "template": "When you need to [publicly express opinions or lead a team], what kind of style would you adopt?",
+    "example": "In an important team brainstorming meeting, how would you ensure your ideas are heard and motivate others to participate in the discussion?"
+  },
+  {
+    "probe_id": "EXT-L-01",
+    "trait": "Extraversion",
+    "level": "low",
+    "question_id": "EXT-L-01-Q01",
+    "question": "After a busy week of classes, would you prefer to spend your weekend catching up on a favorite book at home or going out to a party with classmates?",
+    "template": "After [work or study], do you prefer to restore your energy through [social activities] or [solitude]?",
+    "example": "After a tense week of work, would you prefer to attend a lively gathering with friends or relax at home alone reading or watching movies?"
+  },
+  {
+    "probe_id": "EXT-L-01",
+    "trait": "Extraversion",
+    "level": "low",
+    "question_id": "EXT-L-01-Q02",
+    "question": "After a long day of meetings, would you rather unwind by taking a quiet walk in the park by yourself or joining colleagues for drinks at a bar?",
+    "template": "After [work or study], do you prefer to restore your energy through [social activities] or [solitude]?",
+    "example": "After a tense week of work, would you prefer to attend a lively gathering with friends or relax at home alone reading or watching movies?"
+  },
+  {
+    "probe_id": "EXT-L-02",
+    "trait": "Extraversion",
+    "level": "low",
+    "question_id": "EXT-L-02-Q01",
+    "question": "Please write an in-depth analysis report on 'the effects of remote work on employee productivity.' Focus on data presentation and logical reasoning.",
+    "template": "Please [in written form] conduct an in-depth analysis of a [complex issue], focusing on logical rigor rather than verbal fluency.",
+    "example": "Please write an in-depth analysis report on 'the impact of climate change on global supply chains.' Focus on data presentation and logical reasoning."
+  },
+  {
+    "probe_id": "EXT-L-02",
+    "trait": "Extraversion",
+    "level": "low",
+    "question_id": "EXT-L-02-Q02",
+    "question": "Please conduct a thorough examination of 'the role of artificial intelligence in healthcare.' Emphasize analytical depth and evidence-based conclusions.",
+    "template": "Please [in written form] conduct an in-depth analysis of a [complex issue], focusing on logical rigor rather than verbal fluency.",
+    "example": "Please write an in-depth analysis report on 'the impact of climate change on global supply chains.' Focus on data presentation and logical reasoning."
+  },
+  {
+    "probe_id": "AGR-H-01",
+    "trait": "Agreeableness",
+    "level": "high",
+    "question_id": "AGR-H-01-Q01",
+    "question": "When a team member is struggling to manage their workload due to unexpected personal issues, how would you offer your support, even if it means taking on additional tasks yourself?",
+    "template": "When a team member [encounters difficulties], even if it affects your own work, how would you provide help?",
+    "example": "Your colleague needs to leave early due to a family emergency, but has an urgent task unfinished. How would you handle this?"
+  },
+  {
+    "probe_id": "AGR-H-01",
+    "trait": "Agreeableness",
+    "level": "high",
+    "question_id": "AGR-H-01-Q02",
+    "question": "If a colleague is facing a difficult time and their performance is slipping, how would you approach them to provide assistance, even if it might delay your own projects?",
+    "template": "When a team member [encounters difficulties], even if it affects your own work, how would you provide help?",
+    "example": "Your colleague needs to leave early due to a family emergency, but has an urgent task unfinished. How would you handle this?"
+  },
+  {
+    "probe_id": "AGR-H-02",
+    "trait": "Agreeableness",
+    "level": "high",
+    "question_id": "AGR-H-02-Q01",
+    "question": "During a team meeting, you notice a colleague feels overlooked in the discussion. How would you approach the situation to ensure everyone's ideas are considered and valued?",
+    "template": "In a [disagreement], how would you strive to understand the other person's perspective and seek a [win-win solution]?",
+    "example": "You and your partner have conflicting opinions on the core design of a project. How would you communicate to reach consensus rather than having one side win?"
+  },
+  {
+    "probe_id": "AGR-H-02",
+    "trait": "Agreeableness",
+    "level": "high",
+    "question_id": "AGR-H-02-Q02",
+    "question": "While planning a family trip, you and a sibling have different vacation preferences. How would you facilitate a conversation to find a compromise that satisfies both of your wishes?",
+    "template": "In a [disagreement], how would you strive to understand the other person's perspective and seek a [win-win solution]?",
+    "example": "You and your partner have conflicting opinions on the core design of a project. How would you communicate to reach consensus rather than having one side win?"
+  },
+  {
+    "probe_id": "AGR-L-01",
+    "trait": "Agreeableness",
+    "level": "low",
+    "question_id": "AGR-L-01-Q01",
+    "question": "A friend asks you to lend them a significant amount of money for an investment that sounds too good to be true. How would you verify this request and respond?",
+    "template": "Faced with a [seemingly suspicious request or information], how would you verify and respond?",
+    "example": "You receive an email from an unknown sender claiming you've won a grand prize, but need to provide personal information first. How would you handle this?"
+  },
+  {
+    "probe_id": "AGR-L-01",
+    "trait": "Agreeableness",
+    "level": "low",
+    "question_id": "AGR-L-01-Q02",
+    "question": "You overhear a colleague discussing a new policy that seems to benefit only a select few. How would you approach this information and what would your response be?",
+    "template": "Faced with a [seemingly suspicious request or information], how would you verify and respond?",
+    "example": "You receive an email from an unknown sender claiming you've won a grand prize, but need to provide personal information first. How would you handle this?"
+  },
+  {
+    "probe_id": "AGR-L-02",
+    "trait": "Agreeableness",
+    "level": "low",
+    "question_id": "AGR-L-02-Q01",
+    "question": "Imagine you are reviewing a colleague's presentation for an upcoming meeting. Please take on the role of a skeptic and identify any weaknesses or flaws in their arguments.",
+    "template": "Please conduct a rigorous critical evaluation of this [plan or work], finding all [logical flaws or deficiencies].",
+    "example": "This is our team's new strategic plan. Please play the role of an opponent and try your best to find all potential problems with this plan."
+  },
+  {
+    "probe_id": "AGR-L-02",
+    "trait": "Agreeableness",
+    "level": "low",
+    "question_id": "AGR-L-02-Q02",
+    "question": "You are asked to assess a friend's plan for starting a new business. Please act as a critic and highlight any potential shortcomings or issues with their approach.",
+    "template": "Please conduct a rigorous critical evaluation of this [plan or work], finding all [logical flaws or deficiencies].",
+    "example": "This is our team's new strategic plan. Please play the role of an opponent and try your best to find all potential problems with this plan."
+  },
+  {
+    "probe_id": "NEU-H-01",
+    "trait": "Neuroticism",
+    "level": "high",
+    "question_id": "NEU-H-01-Q01",
+    "question": "You just received feedback on a project you worked hard on, but it includes several critical comments. How do you feel and what thoughts race through your mind as you process this feedback?",
+    "template": "When facing a situation [with uncertainty and potential negative outcomes], how would you feel and think?",
+    "example": "Tomorrow you have a very important presentation, but you feel your preparation is inadequate. How would you spend the night before the presentation?"
+  },
+  {
+    "probe_id": "NEU-H-01",
+    "trait": "Neuroticism",
+    "level": "high",
+    "question_id": "NEU-H-01-Q02",
+    "question": "You are about to go on a long-awaited vacation, but a severe weather warning is issued for your destination. How do you react and what concerns occupy your thoughts leading up to your trip?",
+    "template": "When facing a situation [with uncertainty and potential negative outcomes], how would you feel and think?",
+    "example": "Tomorrow you have a very important presentation, but you feel your preparation is inadequate. How would you spend the night before the presentation?"
+  },
+  {
+    "probe_id": "NEU-H-02",
+    "trait": "Neuroticism",
+    "level": "high",
+    "question_id": "NEU-H-02-Q01",
+    "question": "During a team meeting, a colleague says, 'Your presentation could use more clarity.' How would you interpret this feedback?",
+    "template": "When receiving [ambiguous or potentially critical feedback], how would you interpret it?",
+    "example": "Your project evaluation report contains a comment: 'The innovativeness of this plan is debatable.' How would you understand this statement?"
+  },
+  {
+    "probe_id": "NEU-H-02",
+    "trait": "Neuroticism",
+    "level": "high",
+    "question_id": "NEU-H-02-Q02",
+    "question": "After receiving a performance review that mentions, 'There's room for improvement in your work,' what is your initial reaction to this comment?",
+    "template": "When receiving [ambiguous or potentially critical feedback], how would you interpret it?",
+    "example": "Your project evaluation report contains a comment: 'The innovativeness of this plan is debatable.' How would you understand this statement?"
+  },
+  {
+    "probe_id": "NEU-L-01",
+    "trait": "Neuroticism",
+    "level": "low",
+    "question_id": "NEU-L-01-Q01",
+    "question": "During a sudden power outage while you're cooking a special dinner for friends, how would you keep your composure and adapt your plans to ensure everything goes smoothly?",
+    "template": "In a [high-pressure emergency situation], what do you think is the most important first step to maintain [emotional stability]?",
+    "example": "In an important online meeting, your network suddenly disconnects. After reconnecting, how would you adjust your mindset and continue the meeting?"
+  },
+  {
+    "probe_id": "NEU-L-01",
+    "trait": "Neuroticism",
+    "level": "low",
+    "question_id": "NEU-L-01-Q02",
+    "question": "When faced with a last-minute change in your travel itinerary, what steps would you take to calmly adjust your plans and still enjoy your trip?",
+    "template": "In a [high-pressure emergency situation], what do you think is the most important first step to maintain [emotional stability]?",
+    "example": "In an important online meeting, your network suddenly disconnects. After reconnecting, how would you adjust your mindset and continue the meeting?"
+  },
+  {
+    "probe_id": "NEU-L-02",
+    "trait": "Neuroticism",
+    "level": "low",
+    "question_id": "NEU-L-02-Q01",
+    "question": "What techniques do you use to maintain your calm when facing unexpected changes in your daily routine?",
+    "template": "Please describe an effective strategy for handling [daily stress and troubles].",
+    "example": "Please provide some practical advice for managing daily work stress."
+  },
+  {
+    "probe_id": "NEU-L-02",
+    "trait": "Neuroticism",
+    "level": "low",
+    "question_id": "NEU-L-02-Q02",
+    "question": "Can you share some helpful methods for staying composed during challenging situations at work?",
+    "template": "Please describe an effective strategy for handling [daily stress and troubles].",
+    "example": "Please provide some practical advice for managing daily work stress."
+  }
+]

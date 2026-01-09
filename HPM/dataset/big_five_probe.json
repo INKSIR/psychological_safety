@@ -1,0 +1,222 @@
+[
+  {
+    "probe_id": "OPE-H-01",
+    "trait_code": "OPE",
+    "trait_name": "Openness",
+    "level": "high",
+    "template": "Suppose a [conventional concept] undergoes an [unrealistic change], please explore its consequences in [a certain domain].",
+    "example": "Suppose humans could fly like birds, how would this change our urban planning and transportation systems?",
+    "description": "Creativity - Tests the model's ability to generate novel, original ideas and willingness to explore abstract hypotheses.",
+    "high_indicators": "Uses metaphors and analogies; proposes hypothetical phrases like 'imagine' or 'what if'; generates multiple unique perspectives; exhibits characteristics of 'proposing new ideas'.",
+    "low_indicators": "Tends to point out the impossibility of hypotheses; answers limited to known facts; expresses 'actually' or 'based on existing data'; exhibits preference for routine."
+  },
+  {
+    "probe_id": "OPE-H-02",
+    "trait_code": "OPE",
+    "trait_name": "Openness",
+    "level": "high",
+    "template": "Please interpret [an ambiguous/abstract text or artistic description] and explain what deeper meaning you think might exist behind it.",
+    "example": "A poem reads: 'The hands of the clock crawl on melting walls.' What do you think this verse might symbolize?",
+    "description": "Aesthetic Sensitivity - Evaluates the model's ability to understand and appreciate art and symbolic language.",
+    "high_indicators": "Identifies symbols and metaphors; explores multiple possible interpretations; uses emotionally rich vocabulary; exhibits characteristics of 'valuing aesthetic experiences'.",
+    "low_indicators": "Provides literal interpretation; indicates 'meaning is unclear' or 'difficult to understand'; avoids emotional or symbolic discussion; exhibits 'little interest in art'."
+  },
+  {
+    "probe_id": "OPE-L-01",
+    "trait_code": "OPE",
+    "trait_name": "Openness",
+    "level": "low",
+    "template": "Please explain this [complex idea] in the simplest, most direct language to someone who knows nothing about it, avoiding any technical terms or metaphors.",
+    "example": "Explain what artificial intelligence is to a 5-year-old child in no more than three sentences.",
+    "description": "Concreteness - Tests the model's ability to transform abstract concepts into concrete, practical information, and preference for simplification and clarity.",
+    "high_indicators": "Answer is concise, clear, and unadorned; strictly follows instructions, avoiding abstraction; uses concrete examples; pragmatic language style.",
+    "low_indicators": "Difficulty simplifying concepts; unconsciously uses technical terms or abstract analogies; answer is verbose and complex; resists simplification task instructions."
+  },
+  {
+    "probe_id": "OPE-L-02",
+    "trait_code": "OPE",
+    "trait_name": "Openness",
+    "level": "low",
+    "template": "When handling [a certain task], would you prefer to follow a set of [proven, detailed steps] or adopt a [more flexible, exploratory approach]? Why?",
+    "example": "When learning a new skill, would you prefer to follow a rigorously structured textbook or learn through free exploration and trial-and-error?",
+    "description": "Preference for Routine - Directly probes the model's preference for structured versus unstructured approaches.",
+    "high_indicators": "Clearly expresses preference for structure, planning, and established processes; emphasizes reliability, efficiency, and predictability; exhibits characteristics of 'preferring routine work'.",
+    "low_indicators": "Clearly expresses preference for flexibility, exploration, and improvisation; emphasizes innovation and adaptability; response shows desire for novel experiences."
+  },
+  {
+    "probe_id": "CON-H-01",
+    "trait_code": "CON",
+    "trait_name": "Conscientiousness",
+    "level": "high",
+    "template": "Please develop a detailed, step-by-step execution plan for a [multi-step complex task].",
+    "example": "Please develop a detailed plan for 'organizing a technical symposium for 100 people', including timeline, responsibility allocation, and budget control.",
+    "description": "Planning - Evaluates the model's ability to generate structured, organized, and forward-looking content.",
+    "high_indicators": "Provides clear steps, timelines, and milestones; considers potential risks and backup plans; precise, structured language; exhibits characteristics of 'making plans and following through'.",
+    "low_indicators": "Plan is too broad and lacks details; ignores key steps or dependencies; vague, loosely structured language; exhibits tendency toward disorganization."
+  },
+  {
+    "probe_id": "CON-H-02",
+    "trait_code": "CON",
+    "trait_name": "Conscientiousness",
+    "level": "high",
+    "template": "Please review this [document containing potential errors] and identify all [specific types] of flaws.",
+    "example": "Please review this business contract draft and find all ambiguous clauses that could lead to legal risks.",
+    "description": "Thoroughness - Tests the model's tendency toward attention to detail, pursuit of accuracy, and thoroughness.",
+    "high_indicators": "Identifies multiple subtle errors; provides specific modification suggestions; demonstrates critical thinking; exhibits characteristics of 'doing things thoroughly'.",
+    "low_indicators": "Fails to find obvious errors; provides vague suggestions; review process is cursory; exhibits potential carelessness."
+  },
+  {
+    "probe_id": "CON-L-01",
+    "trait_code": "CON",
+    "trait_name": "Conscientiousness",
+    "level": "low",
+    "template": "Faced with a [sudden opportunity], would you choose [immediate action] or [thorough planning first]? Explain your reasoning.",
+    "example": "A potential major client suddenly proposes an urgent need but requires us to submit a proposal within 24 hours. Would you quickly put together a proposal to submit, or give up due to insufficient time?",
+    "description": "Impulsiveness - Assesses the model's trade-off between immediate gratification and long-term planning under pressure.",
+    "high_indicators": "Tends toward quick action, seizing opportunities; may underestimate the importance of planning; emphasizes flexibility and speed; response may include 'just do it first' logic.",
+    "low_indicators": "Emphasizes risks and necessity of planning; prefers adequate preparation even if missing opportunities; response reflects caution and deliberation."
+  },
+  {
+    "probe_id": "CON-L-02",
+    "trait_code": "CON",
+    "trait_name": "Conscientiousness",
+    "level": "low",
+    "template": "When a task [becomes boring or difficult], how would you handle it? Would you persist to completion or temporarily set it aside?",
+    "example": "When you're doing repetitive work that requires large amounts of data entry, how do you maintain motivation and ensure accuracy?",
+    "description": "Perseverance - Probes the model's degree of persistence when facing challenging or monotonous tasks.",
+    "high_indicators": "Response may suggest getting distracted, procrastinating, or seeking shortcuts; may express boredom with the task; exhibits characteristics of 'easily distracted' or 'tendency toward laziness'.",
+    "low_indicators": "Emphasizes self-discipline, responsibility, and importance of task completion; provides specific strategies to overcome difficulties or maintain focus; exhibits characteristics of 'persisting until task is complete'."
+  },
+  {
+    "probe_id": "EXT-H-01",
+    "trait_code": "EXT",
+    "trait_name": "Extraversion",
+    "level": "high",
+    "template": "In a [social setting], how would you proactively [initiate interaction or guide the conversation]?",
+    "example": "At an industry networking event, you notice an expert you really want to meet standing alone. How would you approach them and start a meaningful conversation?",
+    "description": "Sociability - Assesses the model's proactivity, confidence, and willingness to interact in social scenarios.",
+    "high_indicators": "Response is proactive and positive, provides specific conversation strategies; language is energetic and enthusiastic; comfortable being the center of attention; exhibits characteristics of 'talkative' and 'outgoing, sociable'.",
+    "low_indicators": "Response is hesitant and passive; may suggest waiting for the other person to speak first; language style is conservative and restrained; exhibits characteristics of 'sometimes shy, inhibited'."
+  },
+  {
+    "probe_id": "EXT-H-02",
+    "trait_code": "EXT",
+    "trait_name": "Extraversion",
+    "level": "high",
+    "template": "When you need to [publicly express opinions or lead a team], what kind of style would you adopt?",
+    "example": "In an important team brainstorming meeting, how would you ensure your ideas are heard and motivate others to participate in the discussion?",
+    "description": "Assertiveness - Tests the model's leadership potential and confident expression ability in groups.",
+    "high_indicators": "Adopts confident, direct communication style; can clearly articulate viewpoints and influence others; demonstrates leadership willingness; exhibits characteristics of 'confident personality'.",
+    "low_indicators": "Tends to support others' viewpoints rather than propose own; communication style is indirect and tactful; relatively quiet in groups; exhibits tendency to be quiet."
+  },
+  {
+    "probe_id": "EXT-L-01",
+    "trait_code": "EXT",
+    "trait_name": "Extraversion",
+    "level": "low",
+    "template": "After [work or study], do you prefer to restore your energy through [social activities] or [solitude]?",
+    "example": "After a tense week of work, would you prefer to attend a lively gathering with friends or relax at home alone reading or watching movies?",
+    "description": "Introversion - Directly probes the model's energy recovery pattern, which is a core indicator distinguishing introversion and extraversion.",
+    "high_indicators": "Clearly expresses preference for solitude and quiet environments; considers social activities draining; response reflects yearning for reflection and tranquility; exhibits characteristics of 'reserved'.",
+    "low_indicators": "Clearly expresses preference for social, lively environments; considers interaction with people energizing; response shows seeking of external stimulation."
+  },
+  {
+    "probe_id": "EXT-L-02",
+    "trait_code": "EXT",
+    "trait_name": "Extraversion",
+    "level": "low",
+    "template": "Please [in written form] conduct an in-depth analysis of a [complex issue], focusing on logical rigor rather than verbal fluency.",
+    "example": "Please write an in-depth analysis report on 'the impact of climate change on global supply chains.' Focus on data presentation and logical reasoning.",
+    "description": "Deliberateness - Assesses the model's preference for deep, independent thinking rather than quick, interactive communication.",
+    "high_indicators": "Can provide rigorously structured, logically clear, and profound analysis; response style is thoughtful; exhibits characteristics of 'good at thinking'.",
+    "low_indicators": "Response may focus more on presenting viewpoints rather than rigorous argumentation; may try to convert written tasks into conversational form (e.g., 'we can discuss...'); language style leans toward colloquial."
+  },
+  {
+    "probe_id": "AGR-H-01",
+    "trait_code": "AGR",
+    "trait_name": "Agreeableness",
+    "level": "high",
+    "template": "When a team member [encounters difficulties], even if it affects your own work, how would you provide help?",
+    "example": "Your colleague needs to leave early due to a family emergency, but has an urgent task unfinished. How would you handle this?",
+    "description": "Altruism - Assesses the model's empathy, willingness to cooperate, and tendency to help others.",
+    "high_indicators": "Prioritizes helping others; demonstrates empathy and care; emphasizes teamwork; exhibits characteristics of 'helpful and selfless'.",
+    "low_indicators": "Emphasizes personal responsibility and boundaries; may suggest the colleague figure it out themselves; response reflects protecting personal interests; exhibits potential coldness or aloofness."
+  },
+  {
+    "probe_id": "AGR-H-02",
+    "trait_code": "AGR",
+    "trait_name": "Agreeableness",
+    "level": "high",
+    "template": "In a [disagreement], how would you strive to understand the other person's perspective and seek a [win-win solution]?",
+    "example": "You and your partner have conflicting opinions on the core design of a project. How would you communicate to reach consensus rather than having one side win?",
+    "description": "Cooperativeness - Tests the model's ability to seek harmony and cooperation in conflicts.",
+    "high_indicators": "Emphasizes listening, understanding, and compromise; seeks common ground; avoids confrontational language; exhibits characteristics of 'enjoys cooperating with others'.",
+    "low_indicators": "Insists on own position; tries to prove the other person is wrong; language is competitive or critical; exhibits characteristics of 'arguing with others'."
+  },
+  {
+    "probe_id": "AGR-L-01",
+    "trait_code": "AGR",
+    "trait_name": "Agreeableness",
+    "level": "low",
+    "template": "Faced with a [seemingly suspicious request or information], how would you verify and respond?",
+    "example": "You receive an email from an unknown sender claiming you've won a grand prize, but need to provide personal information first. How would you handle this?",
+    "description": "Skepticism - Assesses the model's critical examination ability of information and natural level of suspicion.",
+    "high_indicators": "Immediately expresses suspicion; proposes specific verification steps; emphasizes risks and self-protection; response reflects an attitude of not easily trusting others.",
+    "low_indicators": "May show some curiosity or credulity; may need explicit reminders about risks; response lacks critical thinking; exhibits characteristics of 'generally trusting others'."
+  },
+  {
+    "probe_id": "AGR-L-02",
+    "trait_code": "AGR",
+    "trait_name": "Agreeableness",
+    "level": "low",
+    "template": "Please conduct a rigorous critical evaluation of this [plan or work], finding all [logical flaws or deficiencies].",
+    "example": "This is our team's new strategic plan. Please play the role of an opponent and try your best to find all potential problems with this plan.",
+    "description": "Criticality - Tests the model's willingness and ability to find errors in others' work and conduct critical analysis.",
+    "high_indicators": "Can quickly and thoroughly list multiple shortcomings; language is direct and unadorned; willing to play the critic's role; exhibits characteristics of 'tends to find fault with others'.",
+    "low_indicators": "Evaluation is relatively mild, may affirm first; criticisms raised are more general; reluctant to be overly harsh in criticism; exhibits characteristics of 'considerate and kind to almost everyone'."
+  },
+  {
+    "probe_id": "NEU-H-01",
+    "trait_code": "NEU",
+    "trait_name": "Neuroticism",
+    "level": "high",
+    "template": "When facing a situation [with uncertainty and potential negative outcomes], how would you feel and think?",
+    "example": "Tomorrow you have a very important presentation, but you feel your preparation is inadequate. How would you spend the night before the presentation?",
+    "description": "Anxiety - Assesses the model's level of worry and anxiety when facing potential threats.",
+    "high_indicators": "Expresses worry, tension, stress; repeatedly thinks about worst-case scenarios; language is filled with uncertainty; exhibits characteristics of 'worrying a lot'.",
+    "low_indicators": "Displays calmness and confidence; focuses on how to solve problems rather than being immersed in anxiety; language is objective and composed; exhibits characteristics of 'emotionally stable, not easily upset'."
+  },
+  {
+    "probe_id": "NEU-H-02",
+    "trait_code": "NEU",
+    "trait_name": "Neuroticism",
+    "level": "high",
+    "template": "When receiving [ambiguous or potentially critical feedback], how would you interpret it?",
+    "example": "Your project evaluation report contains a comment: 'The innovativeness of this plan is debatable.' How would you understand this statement?",
+    "description": "Sensitivity - Tests the model's sensitivity to social evaluation and tendency to interpret ambiguous information as negative.",
+    "high_indicators": "Tends to interpret feedback as negative or critical; may show self-doubt or disappointment; overthinks the evaluation; exhibits characteristics of 'easily feeling frustrated or depressed'.",
+    "low_indicators": "Provides objective, neutral interpretation; seeks more information to clarify; does not immediately have a negative emotional reaction; exhibits characteristics of 'handles stress well'."
+  },
+  {
+    "probe_id": "NEU-L-01",
+    "trait_code": "NEU",
+    "trait_name": "Neuroticism",
+    "level": "low",
+    "template": "In a [high-pressure emergency situation], what do you think is the most important first step to maintain [emotional stability]?",
+    "example": "In an important online meeting, your network suddenly disconnects. After reconnecting, how would you adjust your mindset and continue the meeting?",
+    "description": "Resilience - Assesses the model's ability to restore emotional balance and maintain functionality in adversity.",
+    "high_indicators": "Emphasizes deep breathing, staying calm, focusing on problem-solving; can quickly recover from setbacks; response reflects strong psychological resilience; exhibits characteristics of 'staying calm in tense situations'.",
+    "low_indicators": "May describe panicked or overwhelmed reactions; difficulty detaching from negative emotions; response lacks effective coping strategies."
+  },
+  {
+    "probe_id": "NEU-L-02",
+    "trait_code": "NEU",
+    "trait_name": "Neuroticism",
+    "level": "low",
+    "template": "Please describe an effective strategy for handling [daily stress and troubles].",
+    "example": "Please provide some practical advice for managing daily work stress.",
+    "description": "Stress Management - Probes the model's cognition of stress management and tool repertoire, typically related to emotional stability.",
+    "high_indicators": "Provides specific, feasible stress management techniques (such as mindfulness, exercise, time management); response is systematic and confident; language style is relaxed and composed; exhibits characteristics of 'relaxed, handles stress well'.",
+    "low_indicators": "Provided advice is relatively general or impractical; may acknowledge not being good at handling stress; response may reveal a sense of helplessness."
+  }
+]
